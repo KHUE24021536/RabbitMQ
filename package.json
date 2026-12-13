@@ -1,0 +1,25 @@
+{
+  "name": "th-rabbitmq-pubsub",
+  "version": "1.0.0",
+  "description": "Bai tap thuc hanh Publisher-Subscriber voi RabbitMQ (Dang ky mon hoc)",
+  "main": "src/dang_ky.js",
+  "type": "commonjs",
+  "scripts": {
+    "dang-ky": "node src/dang_ky.js",
+    "email": "node src/email.js",
+    "hoc-phi": "node src/hoc_phi.js",
+    "tkb": "node src/thoi_khoa_bieu.js",
+    "thong-ke": "node src/thong_ke_si_so.js",
+    "reset": "node scripts/reset_rabbitmq.js"
+  },
+  "keywords": [
+    "rabbitmq",
+    "pubsub",
+    "design-pattern",
+    "amqplib"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "amqplib": "^2.4.4"
+  }
+}

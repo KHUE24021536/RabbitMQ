@@ -1,0 +1,7 @@
+node_modules/
+data/
+.sent_messages.json
+Bonus_ Publisher-Subscriber - Design pattern.pdf
+*.log
+.DS_Store
+Thumbs.db
